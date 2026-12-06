@@ -1,0 +1,27 @@
+﻿file,size_mb,tensors,name,arch,file_type,main_types,verdict
+ll32-Q2_K.gguf,554.0,147,Llama 3.2 1b Fp16,llama,10,Q6_K 38%; Q2_K 36%; Q3_K 25%,OK（Q2_K 36%）
+ll32-Q4_K_M.gguf,770.3,147,Llama 3.2 1b Fp16,llama,15,Q4_K 58%; Q6_K 42%; F32 0%,OK（Q4_K 58%）
+ll32-base.gguf,2364.7,147,Llama 3.2 1b Fp16,llama,1,F16 100%; F32 0%,—
+llama3.1-8b-instruct-f16.gguf,15324.5,292,Llama 3.1 8B Instruct,llama,1,F16 100%; F32 0%,OK
+llama3.1-8b-instruct-q2_k.gguf,3031.9,292,Llama 3.1 8B Instruct,llama,10,Q2_K 51%; Q3_K 33%; Q6_K 14%,OK（Q2_K 51%）
+llama3.1-8b-instruct-q4_k_m.gguf,4692.8,292,Llama 3.1 8B Instruct,llama,15,Q4_K 74%; Q6_K 26%; F32 0%,OK（Q4_K 74%）
+phi3-Q2_K.gguf,1438.3,195,Phi 3 Mini 4k Instruct,phi3,10,Q3_K 57%; Q2_K 37%; Q6_K 5%,OK（Q2_K 37%）
+phi3-Q4_K_M.gguf,2285.7,195,Phi 3 Mini 4k Instruct,phi3,15,Q4_K 67%; Q6_K 33%; F32 0%,OK（Q4_K 67%）
+phi3-base.gguf,7289.2,195,Phi 3 Mini 4k Instruct,phi3,1,F16 100%; F32 0%,—
+qwen0.5b-Q2_K.gguf,322.9,290,Qwen0.5B,qwen2,10,Q8_0 43%; Q4_0 42%; Q3_K 14%,命名不符（无 Q2_K 张量）
+qwen0.5b-Q4_K_M.gguf,379.4,290,Qwen0.5B,qwen2,15,Q5_0 44%; Q8_0 37%; Q6_K 11%,命名勉强（Q4_K 仅 8%）
+qwen0.5b-base.gguf,948.1,290,Qwen0.5B,qwen2,32,BF16 100%; F32 0%,—
+qwen1.5b-Q2_K.gguf,645.0,338,Qwen1.5B,qwen2,10,Q2_K 41%; Q3_K 29%; Q6_K 29%,OK（Q2_K 41%）
+qwen1.5b-Q3_K_M.gguf,786.0,338,Qwen1.5B,qwen2,12,Q3_K 45%; Q4_K 31%; Q6_K 23%,OK（Q3_K 45%）
+qwen1.5b-Q4_K_M.gguf,940.4,338,Qwen1.5B,qwen2,15,Q4_K 64%; Q6_K 36%; F32 0%,OK（Q4_K 64%）
+qwen1.5b-Q5_K_M.gguf,1072.9,338,Qwen1.5B,qwen2,17,Q5_K 68%; Q6_K 32%; F32 0%,OK（Q5_K 68%）
+qwen1.5b-Q6_K.gguf,1213.8,338,Qwen1.5B,qwen2,18,Q6_K 100%; F32 0%,OK（Q6_K 100%）
+qwen1.5b-Q8_0.gguf,1570.3,338,Qwen1.5B,qwen2,7,Q8_0 100%; F32 0%,OK（100%）
+qwen1.5b-base.gguf,2950.4,338,Qwen1.5B,qwen2,32,BF16 100%; F32 0%,—
+qwen2.5-7b-instruct-f16.gguf,14531.9,339,Qwen7B,qwen2,1,F16 100%; F32 0%,OK
+qwen2.5-7b-instruct-q2_k.gguf,2876.2,339,Qwen7B,qwen2,10,Q2_K 52%; Q3_K 32%; Q6_K 15%,OK（Q2_K 52%）
+qwen2.5-7b-instruct-q4_k_m.gguf,4466.1,339,Qwen7B,qwen2,15,Q4_K 73%; Q6_K 27%; F32 0%,OK（Q4_K 73%）
+qwen3b-Q2_K.gguf,1215.7,434,Qwen3B,qwen2,10,Q2_K 46%; Q3_K 33%; Q6_K 20%,OK（Q2_K 46%）
+qwen3b-Q3_K_M.gguf,1516.8,434,Qwen3B,qwen2,12,Q3_K 49%; Q4_K 33%; Q6_K 16%,OK（Q3_K 49%）
+qwen3b-Q4_K_M.gguf,1840.5,434,Qwen3B,qwen2,15,Q4_K 69%; Q6_K 31%; F32 0%,OK（Q4_K 69%）
+qwen3b-base.gguf,5892.1,434,Qwen3B,qwen2,32,BF16 100%; F32 0%,—

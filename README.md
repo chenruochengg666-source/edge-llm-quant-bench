@@ -1,21 +1,22 @@
 # 基于纯 CPU 边缘设备的大模型量化评估
 
-> 在 16 GB 无独显轻薄本上，用 llama.cpp 对 Qwen2.5（0.5B/1.5B/3B/7B）、Phi-3-mini、Llama-3.2-1B、Llama-3.1-8B 做从 FP16 到 Q2_K 的系统量化评测，检验 **PPL/KLD 这类保真度指标能否代表下游能力**。
+> 在 16 GB 无独显轻薄本上，用 llama.cpp 对 Qwen2.5（0.5B/1.5B/3B/7B）、Phi-3-mini、Llama-3.2-1B、Llama-3.1-8B 做从 FP16 到 Q2_K 的系统量化评测，检验 **PPL/KLD 这类保真度指标能否代表下游能力**，并进一步证实：**评测协议本身（接口与模板匹配、格式示例、指令语言）是与量化算法同等重要的混杂因素**——同一批模型在协议适配前后，档位判定可被直接翻转。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![llama.cpp](https://img.shields.io/badge/llama.cpp-b11223-blue)](https://github.com/ggml-org/llama.cpp)
-[![Version](https://img.shields.io/badge/version-v1.6.0--unified-green)](CITATION.cff)
+[![Version](https://img.shields.io/badge/version-v1.7.0--protocol-green)](CITATION.cff)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23656925-blue)](https://doi.org/10.5281/zenodo.23656925)
 
 - 主仓库（Gitee）：<https://gitee.com/yfddyqcxy/edge-llm-quant-bench>
-- 镜像/归档（GitHub）：<https://github.com/chenruocheng666-source/edge-llm-quant-bench>
+- 镜像/归档（GitHub）：<https://github.com/chenruochengg666-source/edge-llm-quant-bench>
 - 论文归档（Zenodo DOI）：<https://doi.org/10.5281/zenodo.23656925>
-- 对应提交：`01efe0b9157e5c3fbb31af7798804ca492a030bc`
+- 对应提交：（执行 `git commit` 后请将本行替换为实际提交哈希）
 
 ## 版本记录
 
 | 版本 | 日期 | Zenodo 版本说明 | 主要变更 |
 |---|---|---|---|
+| **v1.7.0-protocol** | 2026-12-06 | 见下方「v1.7.0 版本说明」 | 在 v1.6.0 的基础上进一步发现：即便 FP16/量化档协议已统一，评测协议本身仍可能构成混杂因素——手工拼接 chat template 标记、缺少格式示例、指令语言与模型能力不匹配三者叠加，可使准确率被系统性低估——Llama-3.2-1B 基准由 39.39% 升至 69.53%（+30.14pp，与公开基准 72.4% 一致）、Qwen2.5-0.5B 由 56.02% 升至 71.30%（+15.28pp）；新增完整的协议适配后 ARC-Easy/ARC-Challenge 全量结果（`arc_unified_en/`、`arc_challenge_unified_en/`，20 个模型-档位组合）；新增三因子 2×2×2 独立开关分解，量化「模板标记 / 格式示例 / 指令语言」三层缺陷各自的贡献（模板标记为压倒性主因：Llama-3.2-1B −36.25pp、Qwen2.5-0.5B −24.50pp，单独修正该项即可各回升 37pp；格式示例影响甚微；指令语言的影响因模型而异）；新增历史骨架复刻校准，验证受控实验与历史协议的可比性 |
 | **v1.6.0-unified** | 2026-11-28 | 见下方「v1.6.0 版本说明」 | 修正早期 ARC-Easy 主实验 FP16 与量化档协议不一致：15 个量化档按统一协议重跑，5 个 FP16 补齐 846 题并抽检 500 题（100% 一致）；修正数字标签题；补 0.5B、Phi-3 的 ARC-Challenge；新增答题格式 × 量化 2×2 对照、7B 子集补跑、HWiNFO RAPL 分阶段功耗补测（n=20）、`--no-repack` 内存复测（5 模型 × 3 次）；多步推理原始输出替换为表 S1 对应的重试后版本；0.5B「能力反升」更正为协议差异，改判为沉默区 |
 | **v1.5.0-arcc** | 2026-11-25 | 新增 ARC-Challenge 判据复核与噪声对照实验 | 补 ARC-Challenge 全档位（4 模型 × 1172 题）作为第二判据；新增采样温度噪声对照（0.05~1.0 共 8 个温度 × 3 种子 × 2376 题）；修正「量化正则化」表述为「权重层量化误差导致的准确率反升」 |
 | **v1.4.0-paper** | 2026-11-08 | 见下方「v1.4.0 版本说明」 | 补齐多步推理全量（26 档 × 400 题，含 7B/8B）；新增电源 2×2 析因与 J/token 能耗；新增表5A 双轨判定与表8 全量 CA/Kappa；修正 Extra 口径；文献按首引顺序重排至 41 条；修复 6 个脚本 BOM 与续跑缺陷 |
@@ -25,6 +26,16 @@
 
 > 说明：v1.1.1 与 v1.2.1 的版本说明沿用早期提交信息（英文）；v1.3.0 起改为内容说明；v1.4.0 起采用中英文对照的规范化描述。
 
+
+### v1.7.0 版本说明（Zenodo）
+
+**中文：**
+
+> 在 v1.6.0 的「统一协议」基础上，发现并修正了第三类协议缺陷：即便 FP16 与量化档已采用完全一致的约束与采样参数，若评测指令语言与模型的语言能力不匹配（原协议对英文题库统一使用中文指令），准确率仍会被系统性低估。改用与模型语言能力匹配的英文指令、并补充两条格式示例后，Llama-3.2-1B 的基准准确率由 39.39% 升至 69.53%（+30.14pp，与公开基准 72.4% 基本一致），Qwen2.5-0.5B 由 56.02% 升至 71.30%（+15.28pp）；而作答本就稳定的 Qwen2.5-1.5B/3B 变化仅 −1.69pp/+0.72pp，呈现显著的规模依赖性。15 个可判定档位中，4 档判定被纠正（如 0.5B 的 Q4_K_M 由「沉默区」改判为「统计等价区」），11 档保持不变。为量化三层缺陷（接口模板标记、格式示例、指令语言）各自的贡献，新增 2×2×2 独立开关分解实验：对 Llama-3.2-1B 与 Qwen2.5-0.5B 各跑 8 种协议组合，结果显示模板标记是压倒性主因（单独修正即可使两模型准确率各回升约 37pp），格式示例影响甚微，指令语言的影响具模型依赖性。另新增历史协议骨架复刻校准，证实受控分解实验与历史缺陷协议在同一批题上结果一致，确保两者可比。本版本新增完整的协议适配后 ARC-Easy（`arc_unified_en/`）与 ARC-Challenge（`arc_challenge_unified_en/`）全量结果，涵盖全部 20 个模型-档位组合，是当前论文表2、表3、表6 的权威数据来源；原「统一协议」（中文指令）数据保留于 `arc_unified/`、`arc_challenge_unified/`，仅作历史对照。
+
+**English:**
+
+> Building on the "unified protocol" of v1.6.0, this release identifies and corrects a third class of protocol defect: even when FP16 and quantized variants share identical constraints and sampling parameters, accuracy is still systematically underestimated when the instruction language does not match the model's language proficiency (the prior protocol used Chinese instructions uniformly on an English-dominant item bank). Switching to instruction language matched to each model's capability, with two added format exemplars, raises Llama-3.2-1B's baseline accuracy from 39.39% to 69.53% (+30.14pp, close to its public baseline of 72.4%) and Qwen2.5-0.5B from 56.02% to 71.30% (+15.28pp), while Qwen2.5-1.5B/3B — whose outputs were already stable — change by only −1.69pp/+0.72pp, showing strong size dependence. Of 15 decidable levels, 4 assignments are corrected (e.g., the 0.5B Q4_K_M level moves from "silent zone" to "statistically equivalent zone") and 11 remain unchanged. To quantify the individual contribution of each of the three defect layers (template markers, format exemplars, instruction language), a 2×2×2 factorial decomposition was added: running all 8 protocol combinations for Llama-3.2-1B and Qwen2.5-0.5B shows template markers dominate (correcting this factor alone restores ~37pp in each model), format exemplars contribute negligibly, and instruction language is model-dependent. A historical-skeleton replication calibration was also added, confirming the controlled decomposition and the historical defective protocol agree on the same item set. This release adds the complete protocol-adapted ARC-Easy (`arc_unified_en/`) and ARC-Challenge (`arc_challenge_unified_en/`) results covering all 20 model–quantization combinations, now the authoritative source for Tables 2, 3 and 6 of the paper; the earlier "unified protocol" (Chinese instructions) data remains at `arc_unified/`, `arc_challenge_unified/` for historical comparison only.
 
 ### v1.6.0 版本说明（Zenodo）
 
@@ -64,7 +75,9 @@
 
 ---
 
-## 核心发现（v1.6.0，统一评测协议）
+## 核心发现（v1.7.0，评测协议缺陷与适配后结果）
+
+0. **评测协议缺陷是比量化本身更大的混杂因素**：统一了 FP16/量化档约束后（v1.6.0），若指令语言仍与模型语言能力不匹配，准确率依然被系统性低估——改用匹配的指令语言后，Llama-3.2-1B 基准由 39.39% 升至 **69.53%**（+30.14pp，与公开基准 72.4% 基本一致），Qwen2.5-0.5B 由 56.02% 升至 **71.30%**（+15.28pp）；15 个可判定档位中 4 档的区间判定被直接翻转。三因子 2×2×2 分解（接口模板标记 / 格式示例 / 指令语言）表明，模板标记是压倒性主因（单独修正可使两模型各回升约 37pp），格式示例影响甚微，指令语言的影响则具模型依赖性（中文指令对 Llama-3.2-1B 是 +12.25pp 的增益，对 Qwen2.5-0.5B 却是 −7.00pp 的损失）。
 
 1. **效率红利**：Qwen2.5-1.5B 量化至 Q4_K_M，体积 2949→940 MiB（-68.1%），生成速度 11.84→34.35 t/s（约 2.9×）；但 CPU 后端对 Q4_K 权重的在线重排（repack）使峰值内存达到文件体积的 1.83 倍（1720 MiB）。`--no-repack` 复测直接证实：关闭重排后峰值内存降至 1124 MiB（1.20 倍），5 个模型的回落量与各自 Q4_K 张量体积之差均在 0.15 MiB 以内（3B Q4_K_M 回落 1266 MiB；不含 Q4_K 的 Q5_K_M 不变）。交替 6 轮的速度复测显示，在本机 AVX2 平台上重排对预填充无可测收益（−0.9%，配对 t(5)=−1.67），反而使生成慢 6.1%（29.72 对 31.64 t/s，6 轮全部同向，t(5)=−15.3）——即默认重排在此平台上以约 600 MiB 内存换来的是更慢的解码。
 2. **保真度与下游能力双向错配**：Qwen2.5-3B 的 Q4_K_M 保真度报警（ΔPPL 0.775 > 2σ_Δ 0.335）而 ARC-Easy 持平（93.18% 对 93.22%，**误报**）；Qwen2.5-0.5B 的 Q4_K_M 保真度未报警（ΔPPL 0.225 < 0.748，KLD 0.031）而 ARC-Easy 下降 **11.7pp**（h=0.235，q<0.001，**漏报 / 沉默区**）。
@@ -75,8 +88,9 @@
 
 ---
 
-> **统计口径说明（v1.6.0）**：ARC 准确率在统一协议下按全部题目计算（ARC-Easy 2376 题、Challenge 1172 题），所有档位均无推理失败，数字标签已映射为字母。区间判定为 q<0.05 且 |h|≥0.2；判定前检查协议一致性、FP16 判别力与作答稳定性（FP16 单一选项占比 ≤ 50%），判定后附加“结构偏移 / 选项塌缩 / 格式失控”标注。
-> `table3_ARC_*`、`table4_downstream_arc.csv`、`table5_stat_final.csv`、`table5A_zone_judgement.csv`、`table8_ca_kappa_full.csv`、`noise_control_summary.csv` 对应早期协议（按“剔除推理失败后的有效样本”计算），仅供追溯；当前结果见 `arc_easy_judgement.csv`、`arc_challenge_judgement.csv`。
+> **统计口径说明（v1.7.0）**：ARC 准确率按协议适配后的全部题目计算（ARC-Easy 2376 题、Challenge 1172 题），所有档位均无推理失败，数字标签已映射为字母，指令语言与模型语言能力匹配。区间判定为 q<0.05 且 |h|≥0.2；判定前检查协议一致性、FP16 判别力与作答稳定性（FP16 单一选项占比 ≤ 50%），判定后附加"结构偏移 / 选项塌缩 / 格式失控"标注。
+> **当前权威结果**：`results/summary/arc_adapted_protocol_summary.csv`（汇总表）、`results/raw/arc_unified_en/`、`arc_challenge_unified_en/`（逐题原始数据）——对应协议适配后（裸提示 + 两条格式示例 + 匹配指令语言）。
+> `table3_ARC_*`、`table4_downstream_arc.csv`、`table5_stat_final.csv`、`table5A_zone_judgement.csv`、`table8_ca_kappa_full.csv`、`noise_control_summary.csv` 对应最早期协议（FP16/量化档约束不一致，按"剔除推理失败后的有效样本"计算），仅供追溯。`arc_easy_judgement.csv`、`arc_challenge_judgement.csv`、`arc_unified/`、`arc_challenge_unified/` 对应 v1.6.0 的"统一协议"（FP16/量化档约束已统一，但仍用中文指令评测英文题库），同样已被 v1.7.0 的协议适配后结果取代，仅作历史对照（详见 `results/raw/README.md`）。
 
 ## 仓库结构
 
@@ -96,9 +110,14 @@ edge-llm-quant-bench/
 │   │   │   └── compare_easy_challenge.py  # 两套判据逐档对照
 │   │   ├── noise_control/         # ★ v1.5.0 噪声对照实验
 │   │   │   └── run_noise_control.py       # 温度梯度扰动（早期协议，仅供追溯）
-│   │   ├── arc_unified/           # ★ v1.6.0 统一协议重测
+│   │   ├── arc_unified/           # ★ v1.6.0 统一协议重测；★ v1.7.0 新增英文/协议适配后版本
 │   │   │   ├── README_统一协议补充实验.md
-│   │   │   └── run_arc_easy_unified.py    # ARC-Easy/Challenge 重跑、FP16 补跑与抽检、自由作答、7B 补跑
+│   │   │   ├── run_arc_easy_unified.py          # 统一协议重跑（中文指令版，v1.6.0）
+│   │   │   └── run_arc_easy_unified_English.py  # ★ v1.7.0 协议适配后版本（匹配指令语言，当前主结果）
+│   │   ├── protocol_decomp/       # ★ v1.7.0 协议三因子 2×2×2 分解 + 历史骨架复刻校准
+│   │   │   ├── README.md
+│   │   │   ├── run_protocol_decomposition.py
+│   │   │   └── run_protocol_calibration.py
 │   │   ├── run_arc_full.py
 │   │   ├── run_arc_seed.py         # 种子 42–46 重复推理（断点续跑 + 原子写盘）
 │   │   ├── run_reasoning_full.py
@@ -115,7 +134,9 @@ edge-llm-quant-bench/
 │   │   ├── analyze_freeform_2x2.py      # ★ v1.6.0 答题格式 × 量化 2×2 对照
 │   │   ├── mcnemar_reasoning400.py      # ★ v1.6.0 多步推理逐题配对检验
 │   │   ├── analyze_power_hwinfo.py      # ★ v1.6.0 RAPL 分阶段功耗与频率汇总
-│   │   └── analyze_rss_repack.py        # ★ v1.6.0 --no-repack 内存复测与 GGUF 张量类型统计
+│   │   ├── analyze_rss_repack.py        # ★ v1.6.0 --no-repack 内存复测与 GGUF 张量类型统计
+│   │   ├── dump_gguf_meta.py           # ★ v1.7.0 单档 GGUF 元数据与张量构成导出
+│   │   └── batch_gguf_meta.py          # ★ v1.7.0 批量核查 26 档命名是否名副其实
 │   └── 04_plotting/          # 论文图表
 ├── data/                     # 题库与语料（不入库，由脚本下载/生成；见 data/README.md）
 │   ├── arc/  reasoning/  wikitext2/  structured/
@@ -245,6 +266,10 @@ python scripts/03_analysis/analyze_rss_repack.py
 | ★ v1.6.0 电源模式与能耗（论文表 12 修订） | `results/summary/power_hwinfo_summary.csv`；原始 `results/raw/power_hwinfo/` |
 | ★ v1.6.0 7B 子集补跑 | `results/raw/arc_7b_subset_fill/` |
 | ★ v1.6.0 CPU 重排内存与速度复测 | `results/summary/rss_repack_summary.csv`、`speed_repack_summary.csv`（交替 6 轮）、`gguf_tensor_types.csv`；原始 `results/raw/rss_repack/`（`speed_repack.csv` 为首批顺序测量，受顺序影响，仅供追溯） |
+| ★ v1.7.0 协议适配后 ARC-Easy / ARC-Challenge 全量结果（论文表2 ARC-Easy 列、表3、表6） | `results/summary/arc_adapted_protocol_summary.csv`；原始 `results/raw/arc_unified_en/`、`arc_challenge_unified_en/` |
+| ★ v1.7.0 三因子 2×2×2 协议缺陷分解（论文3.6节、表S17） | `results/summary/protocol_decomposition_summary.csv`、`protocol_decomposition_report.md`；原始 `results/raw/protocol_decomp/` |
+| ★ v1.7.0 历史协议骨架复刻校准 | `results/summary/protocol_calibration_summary.csv`；原始 `results/raw/protocol_calibration/` |
+| ★ v1.7.0 GGUF 张量构成核查（论文贡献(4)、表2 注、局限性；26 档中 24 档命名相符） | `results/summary/gguf_composition_summary.csv`；原始 `results/raw/gguf_meta/`；脚本 `scripts/03_analysis/dump_gguf_meta.py`、`batch_gguf_meta.py` |
 
 ---
 
@@ -305,6 +330,8 @@ python scripts/03_analysis/analyze_rss_repack.py
 8. 多步推理原始输出（v1.6.0 起为经 3 次重试的新版）仍有少量空响应（每档约 5~25 题，Phi-3 FP16 为 242 题），相关结论以「双方均有效」的题目为分析集；重试前的旧版见 `results/legacy/reasoning_pre_retry/`。
 9. Qwen2.5-0.5B 隐藏维度 896 不是 256 的整数倍，其「Q4_K_M」档权重以 Q5_0（44%）与 Q8_0（37%）为主，与其他模型的同名档位并非同一量化。
 10. 早期 ARC-Easy 主实验与噪声对照存在 FP16 与量化档协议不一致的问题（见 `scripts/02_evaluation/arc_unified/README_统一协议补充实验.md`），相关数据仅供追溯；答题格式对照仅在 Qwen2.5-0.5B 上进行。
+11. 2×2×2 协议三因子分解仅在 Llama-3.2-1B 与 Qwen2.5-0.5B（两个已证实对协议最敏感的模型）上完成，每格样本 100 题（标准误约 4.8pp），未覆盖全部 7 个模型；其中「指令语言」因子同时改变了题干前缀、引导尾与示例语言，效应不等同于「仅更换指令句语言」。
+12. 历史骨架复刻校准证实受控分解骨架与历史缺陷协议在同一批题上结果一致，但二者在题干前缀、输出约束句、引导尾空格三处书写上仍存在差异，故分解实验的因子贡献应视为「统一骨架下的受控比较」而非「历史落差的逐项还原」。
 
 ---
 
@@ -312,11 +339,11 @@ python scripts/03_analysis/analyze_rss_repack.py
 
 ```bibtex
 @misc{edge_llm_quant_bench_2026,
-  title  = {基于纯 CPU 边缘设备的大模型量化评估：保真度指标失效边界与跨架构实证研究},
+  title  = {纯CPU边缘大模型量化评估：评测协议缺陷、双轨评测框架与实验代码},
   author = {陈家瑜 (Jia-yu CHEN)},
   year   = {2026},
   doi    = {10.5281/zenodo.23656925},
-  url    = {https://github.com/chenruocheng666-source/edge-llm-quant-bench}
+  url    = {https://github.com/chenruochengg666-source/edge-llm-quant-bench}
 }
 ```
 

@@ -1,0 +1,100 @@
+{"id": 6, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 94, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 95, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "答案：A", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 240, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "B", "ok": false, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 285, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 311, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 555, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 620, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 676, "T": 1, "F": 0, "L": 1, "pred": "?", "gold": "C", "ok": false, "raw": "I apologize, but I cannot provide an answer to the last question as it is not a valid question. The question is asking for a definition of a chemical change, but the options provided are not related t", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 759, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 804, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 832, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 837, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 941, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1004, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1095, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1097, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n原因：组织层次是指生物体内组织的层次，组织层次从最简单的组织到最复杂的组织。组织层次的顺序是：组织、细胞、组织系统、组织体。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1110, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "A", "ok": false, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1205, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1262, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1270, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "B", "ok": false, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1302, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1314, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1426, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1447, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "A", "ok": false, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1589, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1591, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A. a mixture", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1630, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "答案：A", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1649, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1860, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A. 红色", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1909, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1969, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2047, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2079, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2102, "T": 1, "F": 0, "L": 1, "pred": "?", "gold": "C", "ok": false, "raw": "I apologize, but I cannot provide an answer to the last question as it is not related to the previous questions. The last question is a multiple-choice question that requires a numerical answer, but t", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2104, "T": 1, "F": 0, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "答案：B", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2111, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "C", "ok": true, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2152, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A. metal", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2227, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2230, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 37, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "C", "ok": true, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 39, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 79, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 106, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A. 1 tall plant to 3 short plants", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 124, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 210, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 220, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "I apologize, but there is no question 4 in the text. Here is the answer:\n\n问：The first powerful telescopes were built during the early 1600s. Scientists at that time were able to learn more about which", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 231, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 279, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 297, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 369, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 408, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 426, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 433, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "C", "ok": true, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 455, "T": 1, "F": 0, "L": 1, "pred": "?", "gold": "D", "ok": false, "raw": "I apologize, but there is no question 4 in the text. However, I can still provide the answer.\n\n问：Because copper is a metal, it is\nA. liquid at room temperature\nB. nonreactive with other substances\nC. ", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 469, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "I apologize, but there is no question 4 in the text. Here is the answer:\n\n问：Twentieth-century research and development of vaccines significantly reduced the threat of\nA. polio.\nB. stroke.\nC. diabetes.", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 483, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 491, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 570, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 574, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 580, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 711, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A.", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 754, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 798, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 818, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "C", "ok": false, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 878, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A classic physics question!\n\nThe correct answer is C. The room becomes warmer as heat energy is added to the room.\n\nExplanation: When the temperature in the room increases from 15°C to 20°C, the tempe", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 931, "T": 1, "F": 0, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "答案：B", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 976, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 981, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "I apologize, but there is no question 4 in the text. Here is the answer:\n\n问：Some campers are sitting around a campfire outside their tent. Which product of the fire is in the form of electromagnetic w", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 987, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A. A\n\n理由：根据问题中提到的“Air is composed of nitrogen, oxygen, and other gases”，这表明Air是一种混合物，具有多种成分。因此，正确答案是C. a mixture。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1128, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1220, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A classic set of multiple-choice questions!\n\nLet's analyze each question:\n\n1. 问：草是什么颜色？\n答案：B. 绿色\n\n2. 问：狗有几条腿？\n答案：C. 4\n\n3. 问：The oil used today is made from the ancient", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1335, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1382, "T": 1, "F": 0, "L": 1, "pred": "B", "gold": "D", "ok": false, "raw": "I apologize, but there is no question 4 in the text. However, I can still provide the answer.\n\n问：What kind of energy conversion occurs after a candle is lit?\n答案：B. light energy to heat energy", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1459, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1532, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1554, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "C", "ok": true, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1571, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1597, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1642, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "A", "ok": false, "raw": "I apologize, but there is no question 4 in the text. However, I can still provide the answer.\n\n问：A tree uses gas A to produce gas B. An animal uses gas B to produce gas A. What is gas B in this cycle?", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1693, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1736, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "B", "ok": false, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1744, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1759, "T": 1, "F": 0, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "I apologize, but there is no question 4. Here are the answers:\n\n问：草是什么颜色？\n答案：B\n\n问：狗有几条腿？\n答案：C\n\n问：Which event will occur in an area after a major flood?\n答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1808, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "C", "ok": true, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1813, "T": 1, "F": 0, "L": 1, "pred": "D", "gold": "D", "ok": true, "raw": "答案：D", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1822, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A. A sports player scores a goal.", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1877, "T": 1, "F": 0, "L": 1, "pred": "?", "gold": "A", "ok": false, "raw": "I apologize, but I cannot provide an answer to the last question as it is not a valid question. The question is asking for a cause of ocean waves, but the options provided are not related to ocean wav", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1918, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A6", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1932, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1940, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A. lab coat", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 1952, "T": 1, "F": 0, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "答案：B", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2001, "T": 1, "F": 0, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "答案：B", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2021, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "C", "ok": true, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2118, "T": 1, "F": 0, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "答案：B", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2146, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2237, "T": 1, "F": 0, "L": 1, "pred": "C", "gold": "A", "ok": false, "raw": "答案：C", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2242, "T": 1, "F": 0, "L": 1, "pred": "?", "gold": "A", "ok": false, "raw": "I apologize, but there is no question 4 in the text. Here is the answer:\n\n问：One positive effect of recycling aluminum cans to manufacture new beverage containers is\nA. conserving Earth's resources\nB. ", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2280, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}
+{"id": 2333, "T": 1, "F": 0, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A。", "protocol": "T1_F0_Lzh_max64_T0_s42"}

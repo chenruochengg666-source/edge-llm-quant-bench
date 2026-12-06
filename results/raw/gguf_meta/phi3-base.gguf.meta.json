@@ -1,0 +1,48 @@
+{
+  "file": "phi3-base.gguf",
+  "size_mb": 7289.2,
+  "n_tensors": 195,
+  "metadata": {
+    "general.architecture": "phi3",
+    "general.type": "model",
+    "general.name": "Phi 3 Mini 4k Instruct",
+    "general.finetune": "4k-instruct",
+    "general.basename": "Phi-3",
+    "general.size_label": "mini",
+    "general.license": "mit",
+    "general.license.link": "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/LICENSE",
+    "phi3.context_length": "4096",
+    "phi3.rope.scaling.original_context_length": "4096",
+    "phi3.embedding_length": "3072",
+    "phi3.feed_forward_length": "8192",
+    "phi3.block_count": "32",
+    "phi3.attention.head_count": "32",
+    "phi3.attention.head_count_kv": "32",
+    "phi3.attention.layer_norm_rms_epsilon": "9.999999747378752e-06",
+    "phi3.rope.dimension_count": "96",
+    "phi3.rope.freq_base": "10000.0",
+    "general.file_type": "1",
+    "phi3.attention.sliding_window": "2047",
+    "general.quantization_version": "2",
+    "tokenizer.ggml.model": "llama",
+    "tokenizer.ggml.pre": "default",
+    "tokenizer.ggml.scores": "<array type=float32 len=32064>",
+    "tokenizer.ggml.token_type": "<array type=int32 len=32064>",
+    "tokenizer.ggml.bos_token_id": "1",
+    "tokenizer.ggml.eos_token_id": "32000",
+    "tokenizer.ggml.unknown_token_id": "0",
+    "tokenizer.ggml.padding_token_id": "32000",
+    "tokenizer.ggml.add_bos_token": "False",
+    "tokenizer.ggml.add_eos_token": "False",
+    "tokenizer.chat_template": "{% for message in messages %}{% if message['role'] == 'system' %}{{'<|system|>\n' + message['content'] + '<|end|>\n'}}{% elif message['role'] == 'user' %}{{'<|user|>\n' + message['content'] + '<|end|>\n'}}{% elif message['role'] == 'assistant' %}{{'<|assistant|>\n' + message['content'] + '<|end|>\n'}}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '<|assistant|>\n' }}{% else %}{{ eos_token }}{% endif %}"
+  },
+  "tensor_type_count": {
+    "F16": 130,
+    "F32": 65
+  },
+  "tensor_type_mb": {
+    "F16": 7287.75,
+    "F32": 0.76
+  },
+  "verdict": "—"
+}

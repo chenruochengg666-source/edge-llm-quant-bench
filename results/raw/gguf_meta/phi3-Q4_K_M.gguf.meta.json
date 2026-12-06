@@ -1,0 +1,50 @@
+{
+  "file": "phi3-Q4_K_M.gguf",
+  "size_mb": 2285.7,
+  "n_tensors": 195,
+  "metadata": {
+    "general.architecture": "phi3",
+    "general.type": "model",
+    "general.name": "Phi 3 Mini 4k Instruct",
+    "general.finetune": "4k-instruct",
+    "general.basename": "Phi-3",
+    "general.size_label": "mini",
+    "general.license": "mit",
+    "general.license.link": "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/LICENSE",
+    "phi3.context_length": "4096",
+    "phi3.rope.scaling.original_context_length": "4096",
+    "phi3.embedding_length": "3072",
+    "phi3.feed_forward_length": "8192",
+    "phi3.block_count": "32",
+    "phi3.attention.head_count": "32",
+    "phi3.attention.head_count_kv": "32",
+    "phi3.attention.layer_norm_rms_epsilon": "9.999999747378752e-06",
+    "phi3.rope.dimension_count": "96",
+    "phi3.rope.freq_base": "10000.0",
+    "phi3.attention.sliding_window": "2047",
+    "tokenizer.ggml.model": "llama",
+    "tokenizer.ggml.pre": "default",
+    "tokenizer.ggml.scores": "<array type=float32 len=32064>",
+    "tokenizer.ggml.token_type": "<array type=int32 len=32064>",
+    "tokenizer.ggml.bos_token_id": "1",
+    "tokenizer.ggml.eos_token_id": "32000",
+    "tokenizer.ggml.unknown_token_id": "0",
+    "tokenizer.ggml.padding_token_id": "32000",
+    "tokenizer.ggml.add_bos_token": "False",
+    "tokenizer.ggml.add_eos_token": "False",
+    "tokenizer.chat_template": "{% for message in messages %}{% if message['role'] == 'system' %}{{'<|system|>\n' + message['content'] + '<|end|>\n'}}{% elif message['role'] == 'user' %}{{'<|user|>\n' + message['content'] + '<|end|>\n'}}{% elif message['role'] == 'assistant' %}{{'<|assistant|>\n' + message['content'] + '<|end|>\n'}}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '<|assistant|>\n' }}{% else %}{{ eos_token }}{% endif %}",
+    "general.quantization_version": "2",
+    "general.file_type": "15"
+  },
+  "tensor_type_count": {
+    "Q6_K": 33,
+    "F32": 65,
+    "Q4_K": 97
+  },
+  "tensor_type_mb": {
+    "Q6_K": 746.43,
+    "F32": 0.76,
+    "Q4_K": 1537.84
+  },
+  "verdict": "OK（Q4_K 67%）"
+}

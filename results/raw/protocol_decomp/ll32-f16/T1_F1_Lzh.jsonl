@@ -1,0 +1,100 @@
+{"id": 6, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "A", "ok": false, "raw": "答：B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 94, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 95, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "A", "ok": false, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 240, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 285, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A\n\n推理： \n\nA tornado is a type of severe storm that is most likely to cause damage to a prairie ecosystem. Prairie ecosystems are characterized by open spaces, grasses, and wildflowers, which are sensit", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 311, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 555, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生了解遗传学中的基本概念，即遗传模式的描述。 pedigree chart 是一种用于展示遗传模式的图表，用于显示从一代到一代的遗传特征。其他", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 620, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A\n\n解析：本题考查人体解剖学的基本知识。正确答案是“A. arteries”，因为 arteries是血管的一部分，负责将血液从心脏输送到身体的其他部位，包括肝脏、肾脏、肌", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 676, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\nB. magnetic", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 759, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n解析：本题考查题目中不同物质之间的性质变化的定义。物理变化是指物质的性质或状态发生变化，但其本质不改变。因此，选项A“wood burning”是物理变化，因为木材被烧 cháy后其外", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 804, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 832, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 837, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生找出一个例子是哪一个过程是热能转移的。正确答案是水从液态转变为气态的过程，即水从液态转变为气态的过程", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 941, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1004, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1095, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n推理技巧：后果评估\n\n分析：本题要求考生评估在某种情况下两个生物之间的关系。正确答案“Both the parasite and the host are harmed”表明， parasite 是一种病原体，会对 host 有害，导致 host 的损", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1097, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1110, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生找出在新英格兰地区最能代表 seasonal change 的指标。正确答案是“air temperature”，因为新英格兰的气温变化是最明显的 seasonal change 的指", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1205, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1262, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1270, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A\n\n理由：A、B、C和D都是关于化学反应的例子，但只有一个是正确的。 \n\nA：这是一个物理过程，称为冷冻。冷冻是将液体转变为冰的过程。\n\nB：这是一个化学过程，称为酸化", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1302, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生分析 McClintock 的发现并找出最合适的支持其发现的陈述。正确答案“chromosomes可以移动”是 McClintock 的发现的直接证据，因为她发现了", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1314, "T": 1, "F": 1, "L": 1, "pred": "C", "gold": "B", "ok": false, "raw": "答：C", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1426, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1447, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "A", "ok": false, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1589, "T": 1, "F": 1, "L": 1, "pred": "C", "gold": "C", "ok": true, "raw": "答：C", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1591, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A - A mixture is a combination of two or more substances that are not chemically combined. The contents of the bird feeder are a mixture of sunflower seeds and corn.", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1630, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "C", "ok": false, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1649, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A\n\n解析：本题考查人体解剖学的知识，特别是关节系统的解剖结构。正确答案是 musculoskeletal，因为 osteoarthritis主要影响关节，导致关节软骨和骨骼的损伤。其他选项不正确，因为", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1860, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1909, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "D", "ok": false, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1969, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A - A mixture is a combination of two or more substances that are not chemically combined.", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2047, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A. The Sun would appear larger and brighter.", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2079, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生分析题目中给出的信息并找出最可能的结果。正确答案“how water shapes a stream over time”是水流动的结果，表明水会改变流向、速度", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2102, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2104, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2111, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A. draw the rock shapes\n\nThe best answer is A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2152, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n理由：本题考查的是电气的基本原理。正确答案是“A. metal”，因为金属是可以被电流流动的物质。", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2227, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A\n\n推理技巧：后果评估\n\n分析：该问题要求考生评估特定事件（prairie ecosystem被侵入的新草种）对特定类别的影响。正确答案是“预期的后果”是“新草种”被侵入的", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2230, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生分析星体的生命周期并找出特定阶段的特征。正确答案是“白 dwarf”，这是因为当星体的氢燃料耗尽时，它会变得更加热和", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 37, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 39, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 79, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "A", "ok": false, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 106, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A. 1 tall plant to 3 short plants", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 124, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n推理技巧：后果评估\n\n分析：本题要求考生评估某些化学物质在环境中的行为并确定它们在水中沉积后会污染水体的物质。正确答案是 arsenic，因为它是水中沉积后会污染", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 210, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A。", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 220, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 231, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 279, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 297, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 369, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 408, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A\n\n推理技巧：后果评估\n\n分析：本题要求考生评估 Raleigh man 在使用水的行为的后果。正确答案是 pH，表明考生理解了对水的 pH 值的重要性，因为它可以反映水的酸碱性质", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 426, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：该问题要求考生分析题目中提供的信息并找出 probe 在探测到的特定频率范围。正确答案是 infrared，因为该 probe 在探测到很低能量的辐射方面。", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 433, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生分析星体的形成过程和不同星体的特性。正确答案“年龄”是由星体形成的时间决定的，这是形成星体的关键因素。其他选项“", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 455, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 469, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 483, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生分析每个选项，并找出哪一个是 Earth 的一个小部分。要正确回答，考生需要权衡每个选项的优缺点，并找出哪一个与 Earth 的", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 491, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 570, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "D", "ok": false, "raw": "B. hair", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 574, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A.", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 580, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 711, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 754, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 798, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理： \n\n根据地质学知识，地壳的运动是地球表面和内部的动态过程。地壳的运动包括地震、火山活动、地震和地震。根据问题中提到的“两块地壳 pushed together”，这表明", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 818, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 878, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 931, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 976, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 981, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "答：A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 987, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A.", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1128, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "D", "ok": false, "raw": "答：B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1220, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1335, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A. Its kinetic energy is increasing", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1382, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A\n\n解析： candle flame is a chemical reaction between the wax and oxygen in the air, which produces light and heat. The chemical reaction is: C6H12O6 (wax) + 6O2 → 6CO2 + 6H2O + light energy. This proces", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1459, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：正确答案是 C。虽然 seaweed 可以提供营养和 shelter，但它不是一个可靠的模型。starfish 可以提供一个可靠的模型，但它不是一个完整的环境。 coral reef 是一个复", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1532, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1554, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：这个问题要求考生分析不同动物的特征并找出哪一个最有助于它们在极端环境中生存。正确答案是“长耳”，因为长耳可以帮助动物在寒冷的环境", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1571, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "答：A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1597, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1642, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理技巧：后果评估\n\n分析：这个问题要求考生评估一个循环的后果。树使用气体 A 产生气体 B，动物使用气体 B 产生气体 A。因此，气体 B 是气体 A 的反向反应。", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1693, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n解析：本题考查的是细胞生物学中的基本概念。正确答案是“细胞”。细胞是生物体的基本单位，所有生物的基本功能都由细胞实现。细胞的基本生命活动包括生长、分裂、代谢、分泌、感受器等", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1736, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1744, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1759, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1808, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A\n\n解析：本题考查人体解剖学的基本知识。正确答案是“肌肉”，因为肌肉是人体的重要器官，负责运动和保持身体的姿势。", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1813, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "D", "ok": false, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1822, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "D", "ok": false, "raw": "A. A sports player scores a goal.", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1877, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生分析每个选项的优缺点，并找出最可能的原因。选项 A（风）是正确答案，因为风是产生海浪的主要原因。风可以通过推动水", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1918, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A\n\n推理： \n\n如果一个pond被污染了磷酸盐，会导致algae快速繁殖。磷酸盐会抑制algae的生长，因为磷酸盐会抑制algae的生长。因此，磷酸盐会减", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1932, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "B", "ok": false, "raw": "A\n\n解释：在海洋生态系统中，死的生物，如鱼和algae，沉积到海底。这些生物的死亡会导致它们的残骸被其他生物吸收并重组。", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1940, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A. lab coat\n\n原因：在化学实验中，使用化学品时，需要避免接触皮肤和眼睛。因此，使用化学品的防护 attire，例如 lab coat，是非常重要的。", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 1952, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2001, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2021, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "C", "ok": false, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2118, "T": 1, "F": 1, "L": 1, "pred": "B", "gold": "B", "ok": true, "raw": "B", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2146, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理技巧：后果评估\n\n分析：该问题要求考生评估在 Arizona 的发现的后果。正确答案是“desert”，因为在 Arizona 的发现中，发现了大量的古树木，这表明该地区曾经是湿润的地区。其他", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2237, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A\n\n推理技巧：识别优点和缺点\n\n分析：本题要求考生分析两种植物（树和 kudzu）之间的关系。正确答案是“竞争”，因为 kudzu 是一种植物，它通过吸收树的水和营养物质来", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2242, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2280, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "C", "ok": false, "raw": "A", "protocol": "T1_F1_Lzh_max64_T0_s42"}
+{"id": 2333, "T": 1, "F": 1, "L": 1, "pred": "A", "gold": "A", "ok": true, "raw": "答：A", "protocol": "T1_F1_Lzh_max64_T0_s42"}

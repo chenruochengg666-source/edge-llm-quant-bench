@@ -1,0 +1,7 @@
+﻿model_quant,mean_acc_pct,seed_sd_pp,min_pct,max_pct,item_consistency_pct
+Qwen2.5-1.5B FP16,88.2,0.0,88.2,88.2,100.0
+Qwen2.5-1.5B Q4_K_M,87.88,0.16,87.8,88.2,99.2
+Qwen2.5-1.5B Q2_K,40.36,1.388,37.6,41.2,85.4
+Qwen2.5-3B FP16,91.2,0.0,91.2,91.2,100.0
+Qwen2.5-3B Q4_K_M,91.68,0.16,91.6,92.0,99.6
+Qwen2.5-3B Q2_K,0.0,0.0,0.0,0.0,100.0

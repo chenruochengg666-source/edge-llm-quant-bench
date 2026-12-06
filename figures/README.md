@@ -34,6 +34,7 @@
 | `fig_v16_04_kld_vs_downstream.png` | Qwen2.5-1.5B 的 KLD 与 ARC-Easy、多步推理随档位变化 | 替代本目录 `fig06.png`（KLD–ARC 双轴） |
 | `fig_v16_05_arc_cross_arch.png` | 统一协议下跨架构 ARC-Easy 准确率与区间归属 | 替代本目录 `fig07.png`（跨架构 ARC） |
 | `fig_v16_06_option_collapse.png` | Qwen2.5-0.5B 预测选项分布（单独版） | 补充材料 |
+| `fig_v16_07_efficiency_memory.png` | Qwen2.5-1.5B 推理速度（a）、峰值内存构成（b，含 CPU 重排副本标注）、保真度（c）三联图 | 投稿版图2，替代本目录 `fig01.png`+`fig03.png` |
 
 > 注：本目录 `fig06.png`、`fig07.png` 与 `fig13_noise_control.png` 基于早期 ARC-Easy 协议（仅 FP16 加约束），v1.6.0 起仅供追溯；论文终稿图号以排版后的期刊版本为准。
 

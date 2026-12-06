@@ -1,0 +1,25 @@
+﻿task,model,start,end,minutes,n_done,n_correct,n_qmark,n_empty,protocol
+easy,ll32-f16,2026-12-01 15:18:25,2026-12-01 18:04:28,166.0,2376,1652,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen0.5b-f16,2026-12-01 18:27:43,2026-12-01 19:39:51,72.1,2376,1694,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen0.5b-Q4_K_M,2026-12-01 19:41:00,2026-12-01 20:18:36,37.6,2376,1660,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen0.5b-Q2_K,2026-12-01 20:18:36,2026-12-01 20:48:47,30.2,2376,1550,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,ll32-Q4_K_M,2026-12-01 20:49:38,2026-12-01 21:52:32,62.9,2376,1613,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,ll32-Q2_K,2026-12-01 21:52:32,2026-12-01 22:42:33,50.0,2376,712,1,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen1.5b-f16,2026-12-02 07:32:45,2026-12-02 11:03:21,210.6,2376,2105,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen1.5b-Q4_K_M,2026-12-02 11:03:21,2026-12-02 12:22:28,79.1,2376,2084,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen1.5b-Q3_K_M,2026-12-02 12:22:28,2026-12-02 13:33:04,70.6,2376,1976,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen1.5b-Q2_K,2026-12-02 13:33:04,2026-12-02 14:34:46,61.7,2376,1338,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen1.5b-Q8_0,2026-12-02 14:34:46,2026-12-02 16:41:28,126.7,2376,2102,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen1.5b-Q6_K,2026-12-02 16:41:28,2026-12-02 18:17:08,95.7,2376,2099,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen1.5b-Q5_K_M,2026-12-02 18:17:08,2026-12-02 19:44:24,87.3,2376,2100,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen3b-Q2_K,2026-12-02 20:46:49,2026-12-02 22:40:33,113.7,2376,0,2376,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen3b-f16,2026-12-03 07:11:16,2026-12-03 14:03:21,412.1,2376,2232,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen3b-Q4_K_M,2026-12-03 15:09:41,2026-12-03 17:41:18,151.6,2376,2213,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen3b-Q3_K_M,2026-12-03 17:41:18,2026-12-03 19:50:18,129.0,2376,2051,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,phi3-Q2_K,2026-12-03 19:51:09,2026-12-03 22:03:49,132.7,2376,2068,1,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,phi3-f16,2026-12-04 06:22:00,2026-12-04 14:40:32,498.5,2276,2172,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,phi3-Q4_K_M,2026-12-04 14:40:32,2026-12-04 17:48:15,187.7,2376,2261,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen2.5-7b-instruct-q4_k_m,2026-12-05 19:04:06,2026-12-05 20:13:59,69.9,500,475,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,qwen2.5-7b-instruct-q2_k,2026-12-05 20:13:59,2026-12-05 21:02:01,48.0,500,445,1,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,llama3.1-8b-instruct-q4_k_m,2026-12-05 21:03:24,2026-12-05 22:17:39,74.3,500,459,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix
+easy,llama3.1-8b-instruct-q2_k,2026-12-05 22:17:39,2026-12-05 23:08:44,51.1,500,413,0,0,unified_v2_en: constraint_all_EN + max_tokens64 + T0 + extract_letter + digit_label_fix

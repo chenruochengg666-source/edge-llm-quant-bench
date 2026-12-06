@@ -1,0 +1,11 @@
+﻿model,cell,acc_pct
+ll32-f16,HIST_zh,41.0
+ll32-f16,HIST_en,33.0
+ll32-f16,T1_F1_Lzh,34.0
+ll32-f16,T1_F1_Len,32.0
+ll32-f16,T0_F0_Len,61.0
+qwen0.5b-f16,HIST_zh,53.0
+qwen0.5b-f16,HIST_en,42.0
+qwen0.5b-f16,T1_F1_Lzh,28.0
+qwen0.5b-f16,T1_F1_Len,39.0
+qwen0.5b-f16,T0_F0_Len,64.0
