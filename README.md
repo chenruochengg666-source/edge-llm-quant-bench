@@ -10,7 +10,7 @@
 - 主仓库（Gitee）：<https://gitee.com/yfddyqcxy/edge-llm-quant-bench>
 - 镜像/归档（GitHub）：<https://github.com/chenruochengg666-source/edge-llm-quant-bench>
 - 论文归档（Zenodo DOI）：<https://doi.org/10.5281/zenodo.23656925>
-- 对应提交：（执行 `git commit` 后请将本行替换为实际提交哈希）
+- 对应提交：<b58e6a5f9c062b67fa6824f2187da7d1e77c9020>
 
 ## 版本记录
 
