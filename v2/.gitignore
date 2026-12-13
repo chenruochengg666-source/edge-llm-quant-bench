@@ -1,0 +1,23 @@
+# 编译产物
+build/
+*.o
+*.obj
+*.exe
+
+# 编辑器与系统
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# 运行中产生的临时产物
+demo_out/
+_state*
+_run*
+_e2e*
+
+# ⚠️ 注意：以下内容必须入库，切勿忽略
+#   results/   —— 逐题预测与环境记录，可复现性的证据
+#   *.csv      —— 协议敏感性汇总表
+#   *.jsonl    —— 协议配置与逐题记录
+# 旧版本曾写 "results/" 与 "*.csv"，会导致 v2/results 整个推不上去，已删除。

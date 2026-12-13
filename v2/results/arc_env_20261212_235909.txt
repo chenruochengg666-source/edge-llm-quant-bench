@@ -1,0 +1,6 @@
+时间：2026-12-12 23:59:09
+协议：threads=8, max_tokens=8, temperature=0, seed=42, 统一输出约束指令
+gcc：gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       713Mi        10Gi        26Mi       270Mi        10Gi
+Swap:          2.0Gi       716Ki       2.0Gi

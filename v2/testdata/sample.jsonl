@@ -1,0 +1,3 @@
+{"model_id":"llama-3.2-1b","quant_level":"Q4_K_M","item_id":0,"prediction":"B","ground_truth":"B","score":1,"protocol_version":"p2-20261201","seed":1234,"timestamp":1765500000}
+{"model_id":"llama-3.2-1b","quant_level":"Q4_K_M","item_id":1,"prediction":"A","ground_truth":"C","score":0,"protocol_version":"p2-20261201","seed":1234,"timestamp":1765500001}
+{"model_id":"qwen2.5-0.5b","quant_level":"Q8_0","item_id":0,"prediction":"A, because","ground_truth":"A","score":1,"protocol_version":"p2-20261201","seed":1234,"timestamp":1765500002}
