@@ -5,12 +5,15 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![llama.cpp](https://img.shields.io/badge/llama.cpp-b11223-blue)](https://github.com/ggml-org/llama.cpp)
 [![Version](https://img.shields.io/badge/version-v1.7.0--protocol-green)](CITATION.cff)
+[![v2.0.0](https://img.shields.io/badge/v2.0.0-C%20native%20engine-blueviolet)](v2/)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23656925-blue)](https://doi.org/10.5281/zenodo.23656925)
 
 - 主仓库（Gitee）：<https://gitee.com/yfddyqcxy/edge-llm-quant-bench>
 - 镜像/归档（GitHub）：<https://github.com/chenruochengg666-source/edge-llm-quant-bench>
-- 论文归档（Zenodo DOI）：<https://doi.org/10.5281/zenodo.23656925>
-- 对应提交：<b58e6a5f9c062b67fa6824f2187da7d1e77c9020>
+- 论文归档（Zenodo DOI）：<https://doi.org/10.5281/zenodo.24888431>
+- 最新归档：<https://doi.org/10.5281/zenodo.23656925>
+- 论文一对应提交：<b58e6a5f9c062b67fa6824f2187da7d1e77c9020>
+- **最新对应提交：`<>`　
 
 > **Concept DOI 会自动跳转到最新版本。请按本表选择你需要的版本。**
 
@@ -19,7 +22,7 @@
 | **v1.7.0** | **论文一《纯CPU边缘大模型量化评测中的评测协议缺陷及其对档位判定的影响》全部数据来源**：ARC-Easy 全量、ARC-Challenge 复核、三因子消融 | (b58e6a5f9c062b67fa6824f2187da7d1e77c9020) |
 | **v1.6.0** | 协议统一版（中文协议→英文协议迁移完成） | (01efe0b9157e5c3fbb31af7798804ca492a030bc) |
 | **v1.5.0** | 早期版本（含 ARC-Challenge 判据复核实验） | (b15729a45098b0a8a7de39ee8a52cae566dd0df8) |
-| **v2.x（本页）** | V2.0 C 原生测量引擎 + qwen1.5b 七档复现数据，位于 `v2/` 目录 | 本分支 `v2/` 目录 |
+| **v2.0.0** | **V2.0 C 原生测量引擎**：单二进制、158 项测试全绿、协议校验、三态记录；**22 档 × 2376 题（52272 题）实测数据** | `v2/` 目录 + tag `v2.0.0` |
 
 > **从论文 DOI 进来的读者：请直接看 `v1.7.0` 标签——那是论文所用版本。**
 > **`v2/` 下的内容是新工具与新一轮实验，不参与论文一《纯CPU边缘大模型量化评测中的评测协议缺陷及其对档位判定的影响》的结论。**
@@ -28,6 +31,7 @@
 
 | 版本 | 日期 | Zenodo 版本说明 | 主要变更 |
 |---|---|---|---|
+| **v2.0.0** | **2026-12-15** | **见下方「v2.0.0 版本说明」** | **V1.7.0（Python）的完全重写：C11、单二进制（137~168 KB）、零第三方依赖。把"评测协议不可信"变成可被程序检查的对象——内置 9 字段协议校验（缺失即拒绝开跑）、内存三元组探针（VmSize/VmRSS/VmSwap）、2 幂分桶直方图、断点续跑、子进程隔离；新增三态记录 `outcome ∈ {correct, wrong, undetermined}`，把"答错"与"提不出答案"分开。**158 项单元测试全绿、零警告**；完成 **22 档 × 2376 题 = 52272 题**端到端实测，关键档位与 v1.7.0 差异 **≤0.2 pp**（1.5B Q4_K_M 85.10 vs 85.19、Q8_0 86.45 vs 86.54、3B Q4_K_M 89.39 vs 89.29、3B Q2_K 0.00 vs 0.00）。**注：本版尚未重算区间归属、未重做 ARC-Challenge 复核与三因子分解，亦未覆盖 `top_p` 等解码参数——见「已知限制」。** |
 | **v1.7.0-protocol** | 2026-12-06 | 见下方「v1.7.0 版本说明」 | 在 v1.6.0 的基础上进一步发现：即便 FP16/量化档协议已统一，评测协议本身仍可能构成混杂因素——手工拼接 chat template 标记、缺少格式示例、指令语言与模型能力不匹配三者叠加，可使准确率被系统性低估——Llama-3.2-1B 基准由 39.39% 升至 69.53%（+30.14pp，与公开基准 72.4% 一致）、Qwen2.5-0.5B 由 56.02% 升至 71.30%（+15.28pp）；新增完整的协议适配后 ARC-Easy/ARC-Challenge 全量结果（`arc_unified_en/`、`arc_challenge_unified_en/`，20 个模型-档位组合）；新增三因子 2×2×2 独立开关分解，量化「模板标记 / 格式示例 / 指令语言」三层缺陷各自的贡献（模板标记为压倒性主因：Llama-3.2-1B −36.25pp、Qwen2.5-0.5B −24.50pp，单独修正该项即可各回升 37pp；格式示例影响甚微；指令语言的影响因模型而异）；新增历史骨架复刻校准，验证受控实验与历史协议的可比性 |
 | **v1.6.0-unified** | 2026-11-28 | 见下方「v1.6.0 版本说明」 | 修正早期 ARC-Easy 主实验 FP16 与量化档协议不一致：15 个量化档按统一协议重跑，5 个 FP16 补齐 846 题并抽检 500 题（100% 一致）；修正数字标签题；补 0.5B、Phi-3 的 ARC-Challenge；新增答题格式 × 量化 2×2 对照、7B 子集补跑、HWiNFO RAPL 分阶段功耗补测（n=20）、`--no-repack` 内存复测（5 模型 × 3 次）；多步推理原始输出替换为表 S1 对应的重试后版本；0.5B「能力反升」更正为协议差异，改判为沉默区 |
 | **v1.5.0-arcc** | 2026-11-25 | 新增 ARC-Challenge 判据复核与噪声对照实验 | 补 ARC-Challenge 全档位（4 模型 × 1172 题）作为第二判据；新增采样温度噪声对照（0.05~1.0 共 8 个温度 × 3 种子 × 2376 题）；修正「量化正则化」表述为「权重层量化误差导致的准确率反升」 |
@@ -38,6 +42,31 @@
 
 > 说明：v1.1.1 与 v1.2.1 的版本说明沿用早期提交信息（英文）；v1.3.0 起改为内容说明；v1.4.0 起采用中英文对照的规范化描述。
 
+
+### v2.0.0 版本说明（Zenodo）
+
+**中文：**
+
+> 本版将工具链由 Python 重写为 C11 单二进制，目的不是"再跑一遍评测"，而是**把"评测协议不可信"这件事变成可被程序检查的对象**。
+> 引擎内置 9 字段协议校验（`protocol_version / max_tokens / temperature / seed / ctx_len / prompt_template / few_shot / threads / lang`，任一缺失即拒绝开跑）；
+> `threads` 之所以被列为必填，源于实测：同一模型仅改线程数，生成速度可由 0.56 t/s（14 线程）变至 40.58 t/s（6 线程），相差 65 倍。
+> 新增**三态记录**（`correct / wrong / undetermined`），把"模型答错"与"工具未能提取答案"分开——该改动直接改写了 Phi-3-mini Q2_K 的结论：
+> 其整体准确率 61.28%，但**已作答准确率 86.10%**（28.8% 的题未能提取），真实退化仅约 5.6 个百分点。
+> 本版完成 **22 个模型—档位组合 × 2376 题（ARC-Easy）= 52272 题**端到端实测，关键档位与 v1.7.0 差异 **≤0.2 pp**。
+> **须明确区分**：本版已完成**软件测试**（158 项）与**端到端实验**（52272 题），但**科学复现**仅覆盖关键档位的准确率；
+> **区间归属重算、ARC-Challenge 复核、2×2×2 三因子分解尚待后续版本完成**。协议字段亦未覆盖 `top_p`、`repetition_penalty`、输出约束指令、评测任务与后端端点。
+
+**English：**
+
+> This release rewrites the toolchain from Python to a single C11 binary. The goal is not to re-run the benchmark, but to make
+> "the evaluation protocol may be untrustworthy" a **machine-checkable** property: a built-in 9-field protocol validator (a run is
+> refused if any field is missing), memory triples (VmSize/VmRSS/VmSwap), 2-power bucketed histograms, resumable runs, and subprocess isolation.
+> A new **three-state outcome** (`correct / wrong / undetermined`) separates "the model answered incorrectly" from "the harness failed to
+> extract an answer" — this alone revised the verdict for Phi-3-mini Q2_K (61.28% overall, **86.10% among answered**, ~5.6 pp true degradation).
+> **158 unit tests pass with zero warnings**; an end-to-end run covers **22 model–quantization combinations × 2376 questions = 52,272 items**,
+> with key configurations within **0.2 pp** of v1.7.0. Note that **software testing** and **end-to-end execution** are complete, while
+> **scientific reproduction** currently covers accuracy on key configurations only: zone re-computation, ARC-Challenge re-check, and the
+> 2×2×2 factor decomposition are still pending, and decode parameters such as `top_p` are not yet part of the protocol schema.
 
 ### v1.7.0 版本说明（Zenodo）
 
@@ -331,6 +360,18 @@ python scripts/03_analysis/analyze_rss_repack.py
 ---
 
 ## 已知限制
+
+### V2.0 专属限制（2026-12-15 新增）
+
+1. **三类验证中，本版只完成前两类**：软件测试（158 项）与端到端实验（52272 题）已完成；**科学复现仅覆盖关键档位的准确率**。
+2. **区间归属未在 V2.0 重算**——"统计等价/保真先行/同步退化/沉默"的判定仍来自 v1.7.0（V2.0 尚未接入 PPL/KLD 保真度流程）。
+3. **ARC-Challenge 复核未在 V2.0 重做**；论文中"14/15 一致"系 v1.7.0 结果。
+4. **2×2×2 三因子分解未在 V2.0 重做**。
+5. **协议字段未覆盖** `top_p`、`repetition_penalty`、**输出约束指令**、评测任务/题库、后端端点（当前 9 字段，计划 v2.1 补齐）。
+6. **CPU 频率与温度未采集**（WSL2 环境无法可靠读取 hwmon），如实记录而非估算。
+7. **本版不宣称复现全部论文结论**；可作为"工具正确性与端到端可用性"的依据，不足以单独支撑结论级复现。
+
+### v1.7.0 及以前
 
 1. 硬件为单台 16 GB 无独显轻薄本，结论限于「纯 CPU + AVX2」场景。
 2. 主实验覆盖 0.5B–3B，7B/8B 仅测 FP16/Q4_K_M/Q2_K 三档；13B 以上未测。
