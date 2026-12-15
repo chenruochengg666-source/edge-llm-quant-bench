@@ -121,6 +121,7 @@ def run_one_model(model_file, questions, limit, tag=""):
     ctx_size = 2048 if "f16" in model_file else 4096
     proc, port = start_server(model_path, ctx_size)
     ok_cnt = sum(1 for r in results if r.get("ok"))
+    trk = {"correct": 0, "wrong": 0, "undetermined": 0}
 
     try:
         for idx, q in enumerate(todo, 1):
@@ -141,29 +142,37 @@ def run_one_model(model_file, questions, limit, tag=""):
                 err = repr(e)
 
             pred = extract_pred(ans)
+            # 三态分离：correct（答对）/ wrong（答错）/ undetermined（提不出答案）
+            # 理由：把"模型能力不足"与"工具提取失败"分开，否则低分档位的归因会被混在一起。
             gold = q["answerKey"]
             if isinstance(gold, int):
                 gold = labels[gold]
             gold = str(gold).strip().upper()
             ok = (pred == gold)
+            outcome = "undetermined" if pred == "?" else ("correct" if ok else "wrong")
             if ok:
                 ok_cnt += 1
 
-            rec = {"id": q["id"], "pred": pred, "gold": gold, "ok": ok, "raw": ans}
+            rec = {"id": q["id"], "pred": pred, "gold": gold, "ok": ok,
+                   "outcome": outcome, "raw": ans}
             if err:
                 rec["err"] = err   # 出错必须留痕，否则“跑一夜 0 分”无从回溯
             with open(out_file, "a", encoding="utf-8") as f:
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
+            trk[outcome] += 1
             if idx % 50 == 0:
-                print(f"    进度 {idx}/{len(todo)} | 累计准确率 {ok_cnt/max(1,len(done)+idx):.4f}", flush=True)
+                print(f"    进度 {idx}/{len(todo)} | 准确率 {ok_cnt/max(1,len(done)+idx):.4f}"
+                      f" | 对{trk['correct']}/错{trk['wrong']}/未判定{trk['undetermined']}", flush=True)
     finally:
         proc.terminate()
         kill_all_servers()
         time.sleep(2)
 
-    print(f"✅ {model_file} 本轮完成 {len(todo)} 题，累计 {ok_cnt}/{len(done)+len(todo)} = "
-          f"{ok_cnt/max(1,len(done)+len(todo)):.4f}")
+    total = len(done) + len(todo)
+    print(f"✅ {model_file} 本轮完成 {len(todo)} 题，累计 {ok_cnt}/{total} = {ok_cnt/max(1,total):.4f}")
+    print(f"   三态：答对 {trk['correct']} / 答错 {trk['wrong']} / 未判定 {trk['undetermined']}"
+          f"（未判定占本题 {trk['undetermined']/max(1,len(todo)):.1%}）")
 
 
 def main():
