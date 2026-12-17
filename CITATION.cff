@@ -4,7 +4,7 @@ title: "纯CPU边缘大模型量化评估：评测协议缺陷、双轨评测框
 authors:
   - family-names: "陈"
     given-names: "家瑜"
-version: v2.0.0
+version: v2.1.0
 doi: 10.5281/zenodo.23656925   
 date-released: 2026-12-15
 license: MIT
