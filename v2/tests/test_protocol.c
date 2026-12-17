@@ -45,6 +45,16 @@ int main(void)
         CHECK(strstr(rep.msg, "threads") != NULL);
     }
 
+    /* 新增 5 字段（2026-12-17）：instruction 不同必须被拦住 */
+    {
+        ProtocolSpec specs[8];
+        ProtocolReport rep;
+        long n = conductor_load_specs("testdata/protocols_bad_instruction.jsonl", specs, 8);
+        CHECK(n == 2);
+        CHECK(protocol_validate(specs, n, &rep) >= 1);
+        CHECK(strstr(rep.msg, "instruction") != NULL);
+    }
+
     /* 缺 threads 的配置行应被跳过（threads 为必需字段） */
     {
         ProtocolSpec specs[8];

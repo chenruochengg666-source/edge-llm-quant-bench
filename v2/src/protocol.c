@@ -108,6 +108,40 @@ int protocol_validate(const ProtocolSpec *list, long n, ProtocolReport *rep)
             append_diff(rep, "lang", base_desc, cur_desc, 
                         list[0].lang, cur->lang);
         }
+
+        /* ---- 10~14：2026-12-17 新增（补全"影响结论的协议细节"）---- */
+
+        /* 10. 数值比较：top_p */
+        if (list[0].top_p != cur->top_p) {
+            fmt_db(v_base, sizeof(v_base), list[0].top_p);
+            fmt_db(v_cur, sizeof(v_cur), cur->top_p);
+            append_diff(rep, "top_p", base_desc, cur_desc, v_base, v_cur);
+        }
+
+        /* 11. 数值比较：repetition_penalty */
+        if (list[0].repetition_penalty != cur->repetition_penalty) {
+            fmt_db(v_base, sizeof(v_base), list[0].repetition_penalty);
+            fmt_db(v_cur, sizeof(v_cur), cur->repetition_penalty);
+            append_diff(rep, "repetition_penalty", base_desc, cur_desc, v_base, v_cur);
+        }
+
+        /* 12. 字符串比较：instruction（输出约束指令）——实测可改 10.65 pp */
+        if (strcmp(list[0].instruction, cur->instruction) != 0) {
+            append_diff(rep, "instruction", base_desc, cur_desc,
+                        list[0].instruction, cur->instruction);
+        }
+
+        /* 13. 字符串比较：task（评测任务/题库） */
+        if (strcmp(list[0].task, cur->task) != 0) {
+            append_diff(rep, "task", base_desc, cur_desc,
+                        list[0].task, cur->task);
+        }
+
+        /* 14. 字符串比较：backend（接口端点/后端）——论文三因子之一 */
+        if (strcmp(list[0].backend, cur->backend) != 0) {
+            append_diff(rep, "backend", base_desc, cur_desc,
+                        list[0].backend, cur->backend);
+        }
     }
 
     return rep->n_diff; 

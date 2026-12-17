@@ -149,6 +149,23 @@ long conductor_load_specs(const char *path, ProtocolSpec *specs, long cap)
             if (jsonl_get_num(line, "threads", &v))  s->threads = (int)v;
             else { LOGW("缺 threads，跳过该行（线程数是必需协议字段）"); continue; }
 
+            /* ---- 2026-12-17 新增 5 字段（同样必需：缺失即跳过并告警）----
+               top_p / repetition_penalty：解码参数，属协议；
+               instruction：输出约束指令——实测可把准确率从 31.02% 改到 41.67%（+10.65 pp）；
+               task：评测任务/题库；
+               backend：接口端点/后端（论文三因子之一）。 */
+            if (jsonl_get_num(line, "top_p", &v))              s->top_p = v;
+            else { LOGW("缺 top_p，跳过该行（解码参数属协议字段）"); continue; }
+
+            if (jsonl_get_num(line, "repetition_penalty", &v)) s->repetition_penalty = v;
+            else { LOGW("缺 repetition_penalty，跳过该行（解码参数属协议字段）"); continue; }
+
+            if (!jsonl_get_str(line, "instruction", s->instruction, (int)sizeof s->instruction)) { LOGW("缺 instruction，跳过该行（输出约束指令影响可达 10pp）"); continue; }
+
+            if (!jsonl_get_str(line, "task", s->task, (int)sizeof s->task)) { LOGW("缺 task，跳过该行（评测任务/题库属协议字段）"); continue; }
+
+            if (!jsonl_get_str(line, "backend", s->backend, (int)sizeof s->backend)) { LOGW("缺 backend，跳过该行（接口端点属协议字段）"); continue; }
+
             n++;
         }
     }

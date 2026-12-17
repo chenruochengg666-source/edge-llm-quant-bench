@@ -19,6 +19,13 @@ typedef struct {
     int       few_shot;              /* 0 / 1 */
     char      lang[8];               /* "en" / "zh" */
     int       threads;             /* 线程数：可把吞吐改变数十倍，必须纳入协议校验 */
+
+    /* ---- 2026-12-17 新增 5 字段：把"影响结论的协议细节"补全 ---- */
+    double    top_p;                 /* 核采样阈值；属解码参数，必须显式声明 */
+    double    repetition_penalty;     /* 重复惩罚 */
+    char      instruction[32];         /* 输出约束指令标识（如 "letter_only" / "none"）——实测可改 10.65pp */
+    char      task[32];                /* 评测任务/题库（如 "arc-easy" / "arc-challenge"） */
+    char      backend[24];             /* 接口端点/后端（如 "completions" / "chat"）——论文三因子之一 */
 } ProtocolSpec;
 
 /* 校验报告 */
